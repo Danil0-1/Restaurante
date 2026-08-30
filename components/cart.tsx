@@ -6,6 +6,7 @@ import { ArrowLeft, Check, Minus, Plus, ShoppingBag, Trash2, X } from "lucide-re
 import { formatPrice } from "@/lib/restaurant-config"
 import { useCart } from "@/lib/cart-context"
 import { CheckoutForm } from "@/components/checkout-form"
+import { withBasePath } from "@/lib/base-path"
 
 type Step = "cart" | "checkout" | "done"
 
@@ -103,7 +104,7 @@ export function Cart() {
                           className="flex gap-3 overflow-hidden rounded-2xl border border-border bg-background p-3"
                         >
                           <img
-                            src={item.product.image || "/placeholder.svg"}
+                            src={withBasePath(item.product.image) || "/placeholder.svg"}
                             alt={item.product.name}
                             className="h-16 w-16 shrink-0 rounded-xl object-cover"
                           />
