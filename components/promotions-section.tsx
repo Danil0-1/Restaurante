@@ -3,6 +3,7 @@
 import Image from "next/image"
 import { Reveal } from "@/components/reveal"
 import { promotions } from "@/lib/restaurant-config"
+import { withBasePath } from "@/lib/base-path"
 
 export function PromotionsSection() {
   // Si no hay promociones configuradas, la sección no se renderiza en absoluto.
@@ -28,7 +29,7 @@ export function PromotionsSection() {
               <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card">
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
-                    src={promo.image || "/placeholder.svg"}
+                    src={withBasePath(promo.image) || "/placeholder.svg"}
                     alt={promo.title}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"

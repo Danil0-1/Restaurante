@@ -4,6 +4,7 @@ import Image from "next/image"
 import { Leaf } from "lucide-react"
 import { Reveal } from "@/components/reveal"
 import { aboutContent } from "@/lib/restaurant-config"
+import { withBasePath } from "@/lib/base-path"
 
 export function AboutSection() {
   return (
@@ -14,7 +15,7 @@ export function AboutSection() {
             <div className="absolute -left-4 -top-4 h-24 w-24 rounded-full bg-primary/20 blur-2xl" aria-hidden="true" />
             <div className="relative overflow-hidden rounded-2xl border border-border">
               <Image
-                src="/food/ambiance.png"
+                src={withBasePath("/food/ambiance.png")}
                 alt="Cocina de El Jardín preparando hamburguesas al carbón"
                 width={720}
                 height={720}

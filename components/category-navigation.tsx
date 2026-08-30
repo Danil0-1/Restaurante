@@ -3,6 +3,7 @@
 import { motion } from "framer-motion"
 import { categories, type CategoryId } from "@/lib/restaurant-config"
 import { Reveal, StaggerContainer, staggerItem } from "@/components/reveal"
+import { withBasePath } from "@/lib/base-path"
 
 export const SELECT_CATEGORY_EVENT = "eljardin:select-category"
 
@@ -41,7 +42,7 @@ export function CategoryNavigation() {
               }`}
             >
               <img
-                src={cat.image || "/placeholder.svg"}
+                src={withBasePath(cat.image) || "/placeholder.svg"}
                 alt={cat.name}
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-110 group-active:scale-105"
               />

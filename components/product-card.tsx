@@ -4,6 +4,7 @@ import { motion } from "framer-motion"
 import { ChevronRight } from "lucide-react"
 import { formatPrice, type Product } from "@/lib/restaurant-config"
 import { staggerItem } from "@/components/reveal"
+import { withBasePath } from "@/lib/base-path"
 
 export function ProductCard({ product, onSelect }: { product: Product; onSelect: (p: Product) => void }) {
   return (
@@ -17,7 +18,7 @@ export function ProductCard({ product, onSelect }: { product: Product; onSelect:
     >
       <div className="relative aspect-[4/3] overflow-hidden">
         <img
-          src={product.image || "/placeholder.svg"}
+          src={withBasePath(product.image) || "/placeholder.svg"}
           alt={product.name}
           loading="lazy"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"

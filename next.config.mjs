@@ -1,8 +1,13 @@
 /** @type {import('next').NextConfig} */
+const basePath = '/Restaurante'
+
 const nextConfig = {
   output: 'export',
-  basePath: '/Restaurante',
-  assetPrefix: '/Restaurante/',
+  basePath,
+  assetPrefix: `${basePath}/`,
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
+  },
   typescript: {
     ignoreBuildErrors: true,
   },

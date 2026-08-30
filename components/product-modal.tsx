@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "framer-motion"
 import { Minus, Plus, ShoppingBag, X } from "lucide-react"
 import { formatPrice, type Product } from "@/lib/restaurant-config"
 import { useCart } from "@/lib/cart-context"
+import { withBasePath } from "@/lib/base-path"
 
 export function ProductModal({ product, onClose }: { product: Product | null; onClose: () => void }) {
   const { addItem, openCart } = useCart()
@@ -65,7 +66,11 @@ export function ProductModal({ product, onClose }: { product: Product | null; on
             </button>
 
             <div className="relative aspect-[16/10] shrink-0 overflow-hidden">
-              <img src={product.image || "/placeholder.svg"} alt={product.name} className="h-full w-full object-cover" />
+              <img
+                src={withBasePath(product.image) || "/placeholder.svg"}
+                alt={product.name}
+                className="h-full w-full object-cover"
+              />
               <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent" />
             </div>
 
