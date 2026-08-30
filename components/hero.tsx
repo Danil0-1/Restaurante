@@ -4,6 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion"
 import { useRef } from "react"
 import { ArrowRight, UtensilsCrossed } from "lucide-react"
 import { restaurantConfig } from "@/lib/restaurant-config"
+import { withBasePath } from "@/lib/base-path"
 
 export function Hero() {
   const ref = useRef<HTMLDivElement>(null)
@@ -85,7 +86,7 @@ export function Hero() {
               style={{ background: "radial-gradient(circle, #c0261f 0%, transparent 65%)" }}
             />
             <motion.img
-              src="/food/hero-burger.png"
+              src={withBasePath("/food/hero-burger.png")}
               alt="Hamburguesa doble de El Jardín con carne al carbón, cheddar y pan brioche"
               className="relative w-[78vw] max-w-md drop-shadow-2xl md:w-full"
               animate={{ y: [0, -16, 0] }}

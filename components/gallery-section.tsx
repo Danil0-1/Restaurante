@@ -2,6 +2,7 @@
 
 import Image from "next/image"
 import { Reveal } from "@/components/reveal"
+import { withBasePath } from "@/lib/base-path"
 
 const gallery = [
   { src: "/food/hero-burger.png", alt: "Hamburguesa gourmet al carbón" },
@@ -32,7 +33,7 @@ export function GallerySection() {
                 }`}
               >
                 <Image
-                  src={item.src || "/placeholder.svg"}
+                  src={withBasePath(item.src) || "/placeholder.svg"}
                   alt={item.alt}
                   fill
                   className="object-cover transition-transform duration-500 group-hover:scale-110"
