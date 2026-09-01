@@ -17,9 +17,9 @@ const bricolage = Bricolage_Grotesque({
 })
 
 export const metadata: Metadata = {
-  title: 'EL JARDÍN · Hamburguesas, perros y más',
+  title: 'LA BRASA REBELDE · Hamburguesas, perros y más',
   description:
-    'DONDE EL SABOR FLORECE. Descubre hamburguesas al carbón, perros, papas, desgranados y bebidas. Haz tu pedido y recíbelo por WhatsApp.',
+    'SABOR QUE ARDE. Descubre hamburguesas a la brasa, perros, papas rebeldes, maíces y bebidas. Haz tu pedido y recíbelo por WhatsApp.',
   generator: 'v0.app',
   icons: {
     icon: '/icon.jpg',

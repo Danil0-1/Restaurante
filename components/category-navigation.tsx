@@ -5,7 +5,7 @@ import { categories, type CategoryId } from "@/lib/restaurant-config"
 import { Reveal, StaggerContainer, staggerItem } from "@/components/reveal"
 import { withBasePath } from "@/lib/base-path"
 
-export const SELECT_CATEGORY_EVENT = "eljardin:select-category"
+export const SELECT_CATEGORY_EVENT = "labrasarebelde:select-category"
 
 export function selectCategory(id: CategoryId) {
   window.dispatchEvent(new CustomEvent<CategoryId>(SELECT_CATEGORY_EVENT, { detail: id }))
