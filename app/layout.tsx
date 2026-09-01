@@ -6,7 +6,11 @@ import { CartProvider } from '@/lib/cart-context'
 export const metadata: Metadata = {
   title: 'LA BRASA REBELDE · Hamburguesas, perros y más',
   description:
+<<<<<<< HEAD
     'SABOR SIN REGLAS. Descubre hamburguesas al carbón, perros, papas, desgranados y bebidas. Haz tu pedido y recíbelo por WhatsApp.',
+=======
+    'SABOR QUE ARDE. Descubre hamburguesas a la brasa, perros, papas rebeldes, maíces y bebidas. Haz tu pedido y recíbelo por WhatsApp.',
+>>>>>>> 755e4d5f0a0324e62b740ded3c9eb2ca94a36211
   generator: 'v0.app',
   icons: {
     icon: '/icon.jpg',

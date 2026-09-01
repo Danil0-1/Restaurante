@@ -11,6 +11,7 @@ export const RESTAURANT_WHATSAPP_NUMBER = "573242817131"
 
 export const restaurantConfig = {
   name: "LA BRASA REBELDE",
+<<<<<<< HEAD
   tagline: "SABOR SIN REGLAS",
   logo: "/food/logo.png", // Ruta a un logo si se desea (ej. "/logo.png"). Vacío = logotipo tipográfico.
   whatsapp: RESTAURANT_WHATSAPP_NUMBER,
@@ -18,6 +19,15 @@ export const restaurantConfig = {
   address: "Carrera 27 # 34-18 ",
   neighborhood: "Cabecera del Llano - Bucaramanga",
   instagram: "https://instagram.com/labrasarebelde.fastfood",
+=======
+  tagline: "SABOR QUE ARDE",
+  logo: "/food/logo.png", // Ruta a un logo si se desea (ej. "/logo.png"). Vacío = logotipo tipográfico.
+  whatsapp: RESTAURANT_WHATSAPP_NUMBER,
+  phone: "3242817131",
+  address: "Carrera 30 # 12-45",
+  neighborhood: "Barrio El Poblado - Girón",
+  instagram: "https://instagram.com/labrasarebelde",
+>>>>>>> 755e4d5f0a0324e62b740ded3c9eb2ca94a36211
   facebook: "https://facebook.com/[USUARIO]",
   tiktok: "https://tiktok.com/@[USUARIO]",
 }
@@ -39,8 +49,8 @@ export type Category = {
 export const categories: Category[] = [
   { id: "hamburguesas", name: "Hamburguesas", short: "Hamburguesas", image: "/food/burger-1.png" },
   { id: "perros", name: "Perros", short: "Perros", image: "/food/hotdog-1.png" },
-  { id: "tuberculos", name: "Tubérculos", short: "Tubérculos desquiciados", image: "/food/fries-1.png" },
-  { id: "desgranados", name: "Desgranados", short: "Desgranados", image: "/food/desgranado.png" },
+  { id: "tuberculos", name: "Papas Rebeldes", short: "Papas rebeldes", image: "/food/fries-1.png" },
+  { id: "desgranados", name: "Maíces", short: "Maíces", image: "/food/desgranado.png" },
   { id: "bebidas", name: "Bebidas", short: "Bebidas", image: "/food/granizado.png" },
 ]
 
@@ -58,65 +68,65 @@ export type Product = {
 export const products: Product[] = [
   // ---------------- HAMBURGUESAS ----------------
   {
-    id: "flora-crunch",
-    name: "La Flora Crunch",
+    id: "rebelde-crunch",
+    name: "La Rebelde Crunch",
     category: "hamburguesas",
     description:
-      "Jugosa carne de res al carbón, jamón, doble queso cheddar, lechuga, tomate, cebolla al gusto (natural, grille o caramelizada), sweet relish (pepinos agridulces), pan Brioche sellado en mantequilla.",
+      "Carne de res madurada a la brasa, tocineta ahumada, doble queso cheddar, lechuga crespa, tomate, cebolla al gusto (natural, asada o caramelizada), salsa rebelde de la casa, pan artesanal de papa tostado en mantequilla.",
     price: 22000,
     image: "/food/burger-1.png",
   },
   {
-    id: "flor-parrilla",
-    name: "La Flor de la Parrilla",
+    id: "llama-fuego",
+    name: "La Llama de Fuego",
     category: "hamburguesas",
     description:
-      "Jugosa carne de res, pollo desmechado bañado en nuestra deliciosa tártara, tocineta, mix de quesos (cheddar y mozzarella), tomate, lechuga y cebolla al gusto (natural, grille o caramelizada), sweet relish, pan Brioche sellado en mantequilla.",
+      "Carne de res a la parrilla, pollo desmechado en salsa picante ahumada, tocineta crocante, mezcla de quesos (cheddar y mozzarella), tomate, lechuga y cebolla al gusto, jalapeños encurtidos, pan artesanal de papa.",
     price: 21000,
     image: "/food/burger-2.png",
   },
   {
-    id: "capullo-clasico",
-    name: "El Capullo Clásico",
+    id: "clasico-brasero",
+    name: "El Clásico Brasero",
     category: "hamburguesas",
     description:
-      "Jugosa carne de res, jugoso filete de pechuga a la brasa con chimichurri, mermelada de tocineta, cebolla al gusto (natural, caramelizada o grille), queso cheddar, tomate y lechuga, pan brioche sellado en mantequilla.",
+      "Carne de res al carbón, filete de pechuga a la parrilla con chimichurri de la casa, mermelada de cebolla morada, queso cheddar, tomate y lechuga, pan artesanal de papa tostado en mantequilla.",
     price: 16000,
     image: "/food/burger-1.png",
   },
   {
-    id: "silvestre",
-    name: "La Silvestre",
+    id: "doble-candela",
+    name: "La Doble Candela",
     category: "hamburguesas",
     description:
-      "Doble carne de res doblemente jugosa, doble queso cheddar, doble tocineta ahumada, cebolla al gusto (natural, grille o caramelizada), sweet relish (pepinos agridulces), tomate, lechuga romana, pan Brioche sellado en mantequilla.",
+      "Doble carne de res jugosa a la brasa, doble queso cheddar, doble tocineta ahumada, cebolla al gusto (natural, asada o caramelizada), pepinillos agridulces, tomate, lechuga romana, pan artesanal de papa.",
     price: 19000,
     image: "/food/burger-3.png",
   },
   {
-    id: "hojarasca",
-    name: "La Hojarasca",
+    id: "callejera",
+    name: "La Callejera",
     category: "hamburguesas",
     description:
-      "Jugosa carne de res, queso cheddar, jugosa carne desmechada, patacón de maduro, queso rallado, cebolla al gusto (natural, grille o caramelizada), tomate y lechuga, pan Brioche sellado en mantequilla.",
+      "Carne de res a la brasa, queso cheddar, carne de cerdo desmechada en salsa BBQ, tajadas de plátano maduro, queso rallado, cebolla al gusto, tomate y lechuga, pan artesanal de papa.",
     price: 24000,
     image: "/food/burger-2.png",
   },
   {
-    id: "enrredadera",
-    name: "La Enrredadera",
+    id: "enredada-bbq",
+    name: "La Enredada BBQ",
     category: "hamburguesas",
     description:
-      "Jugosa carne de res, chorizo caramelizado, queso apanado, aros de cebolla crocantes, tomate y lechuga, pan Brioche sellado en mantequilla.",
+      "Carne de res a la parrilla, chorizo ahumado caramelizado, queso apanado crocante, aros de cebolla crujiente, tomate y lechuga, pan artesanal de papa.",
     price: 22000,
     image: "/food/burger-3.png",
   },
   {
-    id: "burguer-bosque",
-    name: "Burguer del Bosque",
+    id: "fogon-mayor",
+    name: "Burguer del Fogón Mayor",
     category: "hamburguesas",
     description:
-      "Jugosa carne Angus, queso cheddar, queso Philadelphia, doble tocineta ahumada, crocante de parmesano, sweet relish (pepinos agridulces), aros de cebolla crocantes, tomate y lechuga, pan Brioche sellado en mantequilla.",
+      "Carne Angus a la brasa, queso cheddar, queso crema tipo Philadelphia, doble tocineta ahumada, crocante de parmesano, pepinillos agridulces, aros de cebolla crujiente, tomate y lechuga, pan artesanal de papa.",
     price: 19000,
     image: "/food/hero-burger.png",
   },
@@ -125,172 +135,182 @@ export const products: Product[] = [
     name: "La Reina de la Brasa",
     category: "hamburguesas",
     description:
-      "Jugosa carne de res, pechuga apanada, crocante de parmesano, queso apanado, aros de cebolla crocantes, sweet relish (pepinos agridulces), tomate y lechuga, pan Brioche sellado en mantequilla.",
+      "Carne de res a la parrilla, pechuga apanada crocante, crocante de parmesano, queso apanado, aros de cebolla crujiente, pepinillos agridulces, tomate y lechuga, pan artesanal de papa.",
     price: 25000,
     image: "/food/burger-2.png",
   },
   {
-    id: "botanica-doble",
-    name: "La Botánica Doble",
+    id: "doble-rebeldia",
+    name: "La Doble Rebeldía",
     category: "hamburguesas",
     description:
-      "Jugosa carne Angus, pulled pork (jugosa carne de cerdo desmechada), mix de quesos, aros de cebolla crujiente, crocante de parmesano, pimentón caramelizado, queso mascarpone, vegetales frescos (tomate y lechuga), pan Brioche sellado en mantequilla.",
+      "Carne Angus a la brasa, carne de cerdo desmechada en salsa ahumada, mezcla de quesos, aros de cebolla crujiente, crocante de parmesano, pimentón asado, queso crema tipo mascarpone, tomate y lechuga fresca, pan artesanal de papa.",
     price: 25000,
     image: "/food/burger-3.png",
   },
 
   // ---------------- PERROS ----------------
   {
-    id: "criollo",
-    name: "El Criollo",
+    id: "criollo-ardiente",
+    name: "El Criollo Ardiente",
     category: "perros",
     description:
-      "Pan Brioche, salchicha americana, cebolla al gusto (natural, crispy o caramelizada), sweet relish (pepinos agridulces), papa ripio, queso rallado, queso fundido.",
+      "Pan artesanal, salchicha ahumada tipo americana, cebolla al gusto (natural, crocante o caramelizada), pepinillos agridulces, papa ripio, queso rallado, queso fundido.",
     price: 14000,
     image: "/food/hotdog-1.png",
   },
   {
-    id: "perro-campo",
-    name: "Perro de Campo",
+    id: "perro-rancho",
+    name: "Perro de Rancho",
     category: "perros",
     description:
-      "Pan Brioche, salchicha americana, pollo desmechado bañado en nuestra deliciosa tártara, sweet relish (pepinos agridulces), cebolla al gusto (natural, caramelizada o crispy), queso fundido y tocineta.",
+      "Pan artesanal, salchicha ahumada, pollo desmechado bañado en salsa de la casa, pepinillos agridulces, cebolla al gusto (natural, caramelizada o crocante), queso fundido y tocineta.",
     price: 17500,
     image: "/food/hotdog-1.png",
   },
   {
-    id: "perro-bosque",
-    name: "Perro de Bosque",
+    id: "perro-fogon",
+    name: "Perro del Fogón",
     category: "perros",
     description:
-      "Pan Brioche, salchicha americana, carne desmechada, cebolla al gusto (natural, crispy o caramelizada), sweet relish (pepinos agridulces), queso fundido y tocineta.",
+      "Pan artesanal, salchicha ahumada, carne de res desmechada, cebolla al gusto (natural, crocante o caramelizada), pepinillos agridulces, queso fundido y tocineta.",
     price: 18500,
     image: "/food/hotdog-1.png",
   },
   {
-    id: "perro-encantado",
-    name: "Perro Encantado",
+    id: "perro-encendido",
+    name: "Perro Encendido",
     category: "perros",
     description:
-      "Pan Brioche, chorizo, cebolla al gusto (natural, crispy o caramelizada), queso rallado, sweet relish (pepinos agridulces), mix de tocineta y maíz fundidos en queso mozzarella, aros de cebolla crocante.",
+      "Pan artesanal, chorizo ahumado, cebolla al gusto (natural, crocante o caramelizada), queso rallado, pepinillos agridulces, mezcla de tocineta y maíz fundidos en queso mozzarella, aros de cebolla crujiente.",
     price: 19500,
     image: "/food/hotdog-2.png",
   },
   {
-    id: "perro-organico",
-    name: "Perro Orgánico",
+    id: "perro-casero",
+    name: "Perro Casero",
     category: "perros",
     description:
-      "Pan Brioche, salchicha americana, cebolla al gusto (natural, crispy o caramelizada), sweet relish (pepinos agridulces), jugosa carne desmechada, maduritos fritos en cuadritos, queso rallado, queso mozzarella fundido y aros de cebolla.",
+      "Pan artesanal, salchicha ahumada, cebolla al gusto (natural, crocante o caramelizada), pepinillos agridulces, carne de res desmechada, plátano maduro frito en cuadritos, queso rallado, queso mozzarella fundido y aros de cebolla.",
     price: 22000,
     image: "/food/hotdog-1.png",
   },
   {
-    id: "perro-matorral",
-    name: "Perro del Matorral",
+    id: "perro-monte",
+    name: "Perro del Monte",
     category: "perros",
     description:
-      "Pan Brioche, salchicha americana, cebolla al gusto (natural, crispy o caramelizada), pollo desmechado, carne desmechada, sweet relish (pepinos agridulces), queso fundido y tocineta.",
+      "Pan artesanal, salchicha ahumada, cebolla al gusto (natural, crocante o caramelizada), pollo desmechado, carne de res desmechada, pepinillos agridulces, queso fundido y tocineta.",
     price: 22000,
     image: "/food/hotdog-2.png",
   },
   {
+<<<<<<< HEAD
     id: "guardian-rebelde",
     name: "El Guardián Rebelde",
+=======
+    id: "guardian-brasa",
+    name: "El Guardián de la Brasa",
+>>>>>>> 755e4d5f0a0324e62b740ded3c9eb2ca94a36211
     category: "perros",
     description:
-      "Pan Brioche, salchicha americana, chorizo BBQ picante, cebolla al gusto (natural, caramelizada o crispy), Doritos Flaming Hot, chicharrón picante, sweet relish, queso fundido y aros de cebolla.",
+      "Pan artesanal, salchicha ahumada, chorizo BBQ picante, cebolla al gusto (natural, caramelizada o crocante), tortillas de maíz picantes trituradas, chicharrón picante, pepinillos agridulces, queso fundido y aros de cebolla.",
     price: 21000,
     image: "/food/hotdog-2.png",
   },
 
-  // ---------------- TUBÉRCULOS DESQUICIADOS ----------------
+  // ---------------- PAPAS REBELDES ----------------
   {
-    id: "papas-silvestre",
-    name: "Papas Silvestre",
+    id: "papas-salvajes",
+    name: "Papas Salvajes",
     category: "tuberculos",
     description:
-      "Papas a la francesa, salchicha americana, chorizo, pollo desmechado, cebolla opcional al gusto (grille, caramelizada o crispy), queso rallado y queso mozzarella fundido.",
+      "Papas a la francesa, salchicha ahumada, chorizo, pollo desmechado, cebolla opcional al gusto (asada, caramelizada o crocante), queso rallado y queso mozzarella fundido.",
     price: 24500,
     image: "/food/fries-1.png",
   },
   {
-    id: "papas-huerta",
-    name: "Papas de la Huerta",
+    id: "papas-finca",
+    name: "Papas de la Finca",
     category: "tuberculos",
-    description: "Salchicha americana, papas fritas, queso rallado y queso fundido.",
+    description: "Salchicha ahumada, papas fritas crocantes, queso rallado y queso fundido.",
     price: 24500,
     image: "/food/fries-1.png",
   },
   {
-    id: "salchipapa",
-    name: "Salchipapa",
+    id: "salchipapa-rebelde",
+    name: "Salchipapa Rebelde",
     category: "tuberculos",
-    description: "",
+    description: "Papas fritas crocantes, salchicha ahumada en trozos, queso rallado y salsas de la casa.",
     price: 25000,
     image: "/food/fries-2.png",
   },
   {
+<<<<<<< HEAD
     id: "papas-rebeldes",
     name: "Papas Rebeldes",
+=======
+    id: "papas-casa",
+    name: "Papas de la Casa",
+>>>>>>> 755e4d5f0a0324e62b740ded3c9eb2ca94a36211
     category: "tuberculos",
-    description: "",
+    description: "Papas a la francesa crocantes acompañadas de nuestras salsas artesanales.",
     price: 13000,
     image: "/food/fries-2.png",
   },
   {
-    id: "choripapa",
-    name: "Choripapa",
+    id: "choripapa-ardiente",
+    name: "Choripapa Ardiente",
     category: "tuberculos",
     description:
-      "Chorizo de cerdo, papas fritas, cebolla opcional al gusto (grille, caramelizada o crispy).",
+      "Chorizo de cerdo ahumado, papas fritas crocantes, cebolla opcional al gusto (asada, caramelizada o crocante).",
     price: 15000,
     image: "/food/fries-2.png",
   },
   {
-    id: "papas-invernadero",
-    name: "Papas de Invernadero",
+    id: "papas-fogon",
+    name: "Papas del Fogón",
     category: "tuberculos",
     description:
-      "Papas a la francesa, salchicha americana, chorizo, pollo desmechado, carne desmechada, cebolla opcional al gusto (grille, caramelizada o crispy), queso rallado y queso mozzarella fundido.",
+      "Papas a la francesa, salchicha ahumada, chorizo, pollo desmechado, carne de res desmechada, cebolla opcional al gusto (asada, caramelizada o crocante), queso rallado y queso mozzarella fundido.",
     price: 23500,
     image: "/food/fries-1.png",
   },
 
-  // ---------------- DESGRANADOS ----------------
+  // ---------------- MAÍCES ----------------
   {
-    id: "brotes-primavera",
-    name: "Brotes de Primavera",
+    id: "maiz-primavera",
+    name: "Maíz de Primavera",
     category: "desgranados",
     description:
-      "Maíz tierno, pollo desmechado, jamón, queso mozzarella fundido, queso rallado, acompañado de papas a la francesa.",
+      "Maíz tierno desgranado, pollo desmechado, jamón, queso mozzarella fundido, queso rallado, acompañado de papas a la francesa.",
     price: 19000,
     image: "/food/desgranado.png",
   },
   {
-    id: "brotes-verano",
-    name: "Brotes de Verano",
+    id: "maiz-verano",
+    name: "Maíz de Verano",
     category: "desgranados",
     description:
-      "Maíz tierno, pollo desmechado, jamón, queso mozzarella fundido, queso rallado, acompañado de papas a la francesa.",
+      "Maíz tierno desgranado, pollo desmechado, jamón, queso mozzarella fundido, queso rallado, acompañado de papas a la francesa.",
     price: 22500,
     image: "/food/desgranado.png",
   },
   {
-    id: "brotes-otono",
-    name: "Brotes de Otoño",
+    id: "maiz-otono",
+    name: "Maíz de Otoño",
     category: "desgranados",
     description:
-      "Maíz tierno, salchicha tipo ranchera, pechuga a la plancha en cuadritos, carne a la plancha en cuadritos, queso fundido, queso rallado, acompañado de papas a la francesa.",
+      "Maíz tierno desgranado, salchicha tipo ranchera, pechuga a la plancha en cuadritos, carne de res a la plancha en cuadritos, queso fundido, queso rallado, acompañado de papas a la francesa.",
     price: 21500,
     image: "/food/desgranado.png",
   },
   {
-    id: "brotes-invierno",
-    name: "Brotes de Invierno",
+    id: "maiz-invierno",
+    name: "Maíz de Invierno",
     category: "desgranados",
     description:
-      "Maíz tierno, camarones, pollo desmechado, tocineta, queso fundido, queso rallado, acompañado de papas a la francesa.",
+      "Maíz tierno desgranado, camarones, pollo desmechado, tocineta, queso fundido, queso rallado, acompañado de papas a la francesa.",
     price: 26000,
     image: "/food/desgranado.png",
   },
@@ -379,9 +399,9 @@ export type Promotion = {
 export const promotions: Promotion[] = [
   {
     id: "promo-1",
-    title: "Combo Silvestre + Granizado",
+    title: "Combo Doble Candela + Granizado",
     description:
-      "Lleva La Silvestre acompañada de un granizado natural del sabor que quieras y ahorra frente al precio individual.",
+      "Lleva La Doble Candela acompañada de un granizado natural del sabor que quieras y ahorra frente al precio individual.",
     price: "$24.900",
     date: "Válido de lunes a jueves",
     image: "/food/burger-3.png",
@@ -390,7 +410,7 @@ export const promotions: Promotion[] = [
     id: "promo-2",
     title: "2x1 en Perros Clásicos",
     description:
-      "Todos los miércoles, lleva 2 Perros de Campo por el precio de 1. Ideal para compartir en familia.",
+      "Todos los miércoles, lleva 2 Perros de Rancho por el precio de 1. Ideal para compartir en familia.",
     price: "$17.500",
     date: "Solo los miércoles",
     image: "/food/hotdog-2.png",
@@ -399,7 +419,7 @@ export const promotions: Promotion[] = [
     id: "promo-3",
     title: "Combo Choripapa + Gaseosa",
     description:
-      "Choripapa clásica acompañada de una gaseosa personal 400 ml a un precio especial.",
+      "Choripapa Ardiente acompañada de una gaseosa personal 400 ml a un precio especial.",
     price: "$16.900",
     date: "Todos los días",
     image: "/food/fries-1.png",
@@ -416,17 +436,21 @@ export type Testimonial = {
 export const testimonials: Testimonial[] = [
   {
     id: "t1",
-    name: "Danilo",
-    text: "Me encantaron las hamburgesas y lo mejor es lo rapido que llegan",
+    name: "Camilo",
+    text: "Me encantaron las hamburguesas y lo mejor es lo rápido que llegan",
   },
   {
     id: "t2",
+<<<<<<< HEAD
     name: "Sara",
+=======
+    name: "Valentina",
+>>>>>>> 755e4d5f0a0324e62b740ded3c9eb2ca94a36211
     text: "Excelente comida y muy buen servicio. Todo llegó caliente, las porciones fueron generosas y el sabor estuvo increíble. Sin duda volvería a pedir en La Brasa Rebelde.",
   },
   {
     id: "t3",
-    name: "Nicolas",
+    name: "Andrés",
     text: "Me encantó la comida, todo estaba muy rico y fresco. La atención fue excelente y el pedido llegó rápido. ¡Un lugar al que definitivamente volvería!",
   },
 ]
@@ -457,7 +481,11 @@ export const aboutContent = {
   title: "La historia de La Brasa Rebelde",
   paragraphs: [
     "Una experiencia gastronómica creada para disfrutar productos preparados con dedicación y buenos ingredientes.",
+<<<<<<< HEAD
     "La Brasa Rebelde nació en Bucaramanga como un sueño familiar: llevar comida rápida hecha con el mismo cuidado de una comida casera. Empezamos preparando hamburguesas y perros a la parrilla para vecinos y amigos, cuidando cada detalle del pan, la carne y las salsas. Con el tiempo, esa receta de esfuerzo y buen sabor fue creciendo, y hoy seguimos con la misma esencia: cocinar como si cada pedido fuera para nuestra propia familia.",
+=======
+    "La Brasa Rebelde nació en Girón como un sueño familiar: llevar comida rápida hecha con el mismo cuidado de una comida casera. Empezamos preparando hamburguesas y perros a la parrilla para vecinos y amigos, cuidando cada detalle del pan, la carne y las salsas. Con el tiempo, esa receta de esfuerzo y buen sabor fue creciendo, y hoy seguimos con la misma esencia: cocinar como si cada pedido fuera para nuestra propia familia.",
+>>>>>>> 755e4d5f0a0324e62b740ded3c9eb2ca94a36211
   ],
 }
 

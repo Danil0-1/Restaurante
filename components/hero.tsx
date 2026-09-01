@@ -47,7 +47,7 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.25 }}
             className="mx-auto mt-5 max-w-md text-pretty text-base leading-relaxed text-muted-foreground lg:mx-0 md:text-lg"
           >
-            Descubre hamburguesas, perros, papas, desgranados y bebidas preparados para disfrutar.
+            Descubre hamburguesas, perros, papas rebeldes, maíces y bebidas preparados para disfrutar.
           </motion.p>
 
           <motion.div
@@ -87,7 +87,11 @@ export function Hero() {
             />
             <motion.img
               src={withBasePath("/food/hero-burger.png")}
+<<<<<<< HEAD
               alt="Hamburguesa doble de La Brasa Rebelde con carne al carbón, cheddar y pan brioche"
+=======
+              alt="Hamburguesa doble de La Brasa Rebelde con carne a la brasa, cheddar y pan artesanal"
+>>>>>>> 755e4d5f0a0324e62b740ded3c9eb2ca94a36211
               className="relative w-[78vw] max-w-md drop-shadow-2xl md:w-full"
               animate={{ y: [0, -16, 0] }}
               transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}

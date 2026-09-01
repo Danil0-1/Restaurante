@@ -16,7 +16,11 @@ export function AboutSection() {
             <div className="relative overflow-hidden rounded-2xl border border-border">
               <Image
                 src={withBasePath("/food/ambiance.png")}
+<<<<<<< HEAD
                 alt="Cocina de La Brasa Rebelde preparando hamburguesas al carbón"
+=======
+                alt="Cocina de La Brasa Rebelde preparando hamburguesas a la brasa"
+>>>>>>> 755e4d5f0a0324e62b740ded3c9eb2ca94a36211
                 width={720}
                 height={720}
                 className="h-full w-full object-cover"
