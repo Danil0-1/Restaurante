@@ -16,7 +16,7 @@ export function PromotionsSection() {
       <div className="mx-auto max-w-6xl px-4">
         <Reveal>
           <div className="mb-10 text-center">
-            <p className="text-xs font-medium uppercase tracking-widest text-gold">Ofertas del jardín</p>
+            <p className="text-xs font-medium uppercase tracking-widest text-gold">Ofertas a la brasa</p>
             <h2 className="mt-2 font-display text-3xl font-bold text-balance md:text-4xl lg:text-5xl">
               Promociones
             </h2>

@@ -1,5 +1,5 @@
 // =============================================================
-//  EL JARDÍN — CONFIGURACIÓN EDITABLE
+//  LA BRASA REBELDE — CONFIGURACIÓN EDITABLE
 //  Modifica aquí toda la información del restaurante.
 //  Los valores entre corchetes [ ] son PLACEHOLDERS: reemplázalos
 //  por la información real del restaurante.
@@ -10,14 +10,14 @@
 export const RESTAURANT_WHATSAPP_NUMBER = "573242817131"
 
 export const restaurantConfig = {
-  name: "EL JARDÍN",
-  tagline: "DONDE EL SABOR FLORECE",
+  name: "LA BRASA REBELDE",
+  tagline: "SABOR SIN REGLAS",
   logo: "/food/logo.png", // Ruta a un logo si se desea (ej. "/logo.png"). Vacío = logotipo tipográfico.
   whatsapp: RESTAURANT_WHATSAPP_NUMBER,
   phone: "3242817131",
-  address: "Diagonal 54c # 22b-29 ",
-  neighborhood: "San Antonio de Carrizal - Giron",
-  instagram: "https://instagram.com/eljardin.fastfood",
+  address: "Carrera 27 # 34-18 ",
+  neighborhood: "Cabecera del Llano - Bucaramanga",
+  instagram: "https://instagram.com/labrasarebelde.fastfood",
   facebook: "https://facebook.com/[USUARIO]",
   tiktok: "https://tiktok.com/@[USUARIO]",
 }
@@ -121,8 +121,8 @@ export const products: Product[] = [
     image: "/food/hero-burger.png",
   },
   {
-    id: "reina-jardin",
-    name: "La Reina del Jardín",
+    id: "reina-brasa",
+    name: "La Reina de la Brasa",
     category: "hamburguesas",
     description:
       "Jugosa carne de res, pechuga apanada, crocante de parmesano, queso apanado, aros de cebolla crocantes, sweet relish (pepinos agridulces), tomate y lechuga, pan Brioche sellado en mantequilla.",
@@ -195,8 +195,8 @@ export const products: Product[] = [
     image: "/food/hotdog-2.png",
   },
   {
-    id: "guardian-jardin",
-    name: "El Guardián del Jardín",
+    id: "guardian-rebelde",
+    name: "El Guardián Rebelde",
     category: "perros",
     description:
       "Pan Brioche, salchicha americana, chorizo BBQ picante, cebolla al gusto (natural, caramelizada o crispy), Doritos Flaming Hot, chicharrón picante, sweet relish, queso fundido y aros de cebolla.",
@@ -231,8 +231,8 @@ export const products: Product[] = [
     image: "/food/fries-2.png",
   },
   {
-    id: "papas-jardin",
-    name: "Papas del Jardín",
+    id: "papas-rebeldes",
+    name: "Papas Rebeldes",
     category: "tuberculos",
     description: "",
     price: 13000,
@@ -422,7 +422,7 @@ export const testimonials: Testimonial[] = [
   {
     id: "t2",
     name: "Sara",
-    text: "Excelente comida y muy buen servicio. Todo llegó caliente, las porciones fueron generosas y el sabor estuvo increíble. Sin duda volvería a pedir en Comidas del Jardín.",
+    text: "Excelente comida y muy buen servicio. Todo llegó caliente, las porciones fueron generosas y el sabor estuvo increíble. Sin duda volvería a pedir en La Brasa Rebelde.",
   },
   {
     id: "t3",
@@ -454,10 +454,10 @@ export const socialLinks = {
 }
 
 export const aboutContent = {
-  title: "La historia de El Jardín",
+  title: "La historia de La Brasa Rebelde",
   paragraphs: [
     "Una experiencia gastronómica creada para disfrutar productos preparados con dedicación y buenos ingredientes.",
-    "El Jardín nació en San Antonio de Carrizal como un sueño familiar: llevar comida rápida hecha con el mismo cuidado de una comida casera. Empezamos preparando hamburguesas y perros a la parrilla para vecinos y amigos, cuidando cada detalle del pan, la carne y las salsas. Con el tiempo, esa receta de esfuerzo y buen sabor fue creciendo, y hoy seguimos con la misma esencia: cocinar como si cada pedido fuera para nuestra propia familia.",
+    "La Brasa Rebelde nació en Bucaramanga como un sueño familiar: llevar comida rápida hecha con el mismo cuidado de una comida casera. Empezamos preparando hamburguesas y perros a la parrilla para vecinos y amigos, cuidando cada detalle del pan, la carne y las salsas. Con el tiempo, esa receta de esfuerzo y buen sabor fue creciendo, y hoy seguimos con la misma esencia: cocinar como si cada pedido fuera para nuestra propia familia.",
   ],
 }
 

@@ -38,7 +38,7 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
             className="mt-5 text-balance font-display text-5xl font-extrabold leading-[0.95] tracking-tight text-cream sm:text-6xl md:text-7xl"
           >
-            EL SABOR QUE <span className="text-primary">CRECE</span> CONTIGO
+            EL SABOR QUE <span className="text-primary">SE REBELA</span>
           </motion.h1>
 
           <motion.p
@@ -87,7 +87,7 @@ export function Hero() {
             />
             <motion.img
               src={withBasePath("/food/hero-burger.png")}
-              alt="Hamburguesa doble de El Jardín con carne al carbón, cheddar y pan brioche"
+              alt="Hamburguesa doble de La Brasa Rebelde con carne al carbón, cheddar y pan brioche"
               className="relative w-[78vw] max-w-md drop-shadow-2xl md:w-full"
               animate={{ y: [0, -16, 0] }}
               transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}

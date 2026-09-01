@@ -38,7 +38,7 @@ export function Navbar() {
         <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 md:h-20 md:px-6">
           <a href="#inicio" className="flex items-center gap-2" aria-label={restaurantConfig.name}>
             <span className="font-display text-xl font-extrabold tracking-tight text-cream md:text-2xl">
-              EL <span className="text-gold">JARDÍN</span>
+              LA BRASA <span className="text-gold">REBELDE</span>
             </span>
           </a>
 
@@ -106,7 +106,7 @@ export function Navbar() {
             >
               <div className="mb-10 flex items-center justify-between">
                 <span className="font-display text-xl font-extrabold text-cream">
-                  EL <span className="text-gold">JARDÍN</span>
+                  LA BRASA <span className="text-gold">REBELDE</span>
                 </span>
                 <button
                   onClick={() => setMobileOpen(false)}
